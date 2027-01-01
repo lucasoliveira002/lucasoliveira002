@@ -1,18 +1,20 @@
 <h1 align="center">🧑‍💻 Lucas Shimoda</h1> 
 
-## `Estudante em Desenvolvimento de Sitemas`
-### `Inglês Avançado`
+## `Developer in Training 🐧`
+### `Systems Development Technician from IFSP`
 
-Oi, eu sou o Lucas! Estou cursando Desenvolvimento de Sistemas integrado com o ensino médio no IFSP e uso este espaço para compartilhar meus projetos e aprender cada vez mais sobre programação. Busco aprender mais e evoluir como desenvolvedor.
+
+
+Hello! I'm Lucas! I want to improve as a programmer and learn more about cybersecurity, it's very interesting 👀. I use this space to share my projects and work. I'm always looking to learn new things and improve as a developer.
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 ✉️ **E‑mail:** lucas.oliveiras2@proton.me
 
 ---
 
-### 👾 Linguagens e Tecnologias
+### 👾 Programming Languanges and Technologies
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40"/>  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
@@ -24,17 +26,20 @@ Oi, eu sou o Lucas! Estou cursando Desenvolvimento de Sistemas integrado com o e
 </p>
 
 
-## 📂 Projetos em destaque
+## 📂 Featured Projects
 
-| Projeto | Breve descrição | Tecnologias | Link|
+| Project | Brief Description | Tecnology | Link|
 |---------|-----------------|------------|----------------|
-| **Fute-pedia** | Enciclopédia virtual de times de futebol. | HTML, CSS, JavaScript | https://surl.li/hbkojd |
-| **Cifra de Vinegere** | Projeto Python para criptografar mensagens através de chave.  | Python | https://surl.lt/dteojk | 
-| **Protótipo Semafrom** | Um protótipo de funcionamento de Semáforo para deficiente visuais desenvolvido em equipe (Projeto SEBRAE). | HTML, CSS, JavaScript | https://surl.li/suaoap |
+| **Matemística** | An educational game based in classics 2d as Sonic, designed to teach mathematics to elementary school children. | Godot Script |https://github.com/lucasoliveira002/Matemistica |
+| **Fute-pedia** | Vitual Encyclopedia of Brazilian Football Teams. | HTML, CSS, JavaScript | https://surl.li/hbkojd |
+| **Cifra de Vinegere** | A Python Program that encrypts your message using a key.  | Python | https://surl.lt/dteojk | 
+| **Protótipo Semafrom** | A working prototype of a traffic light for the visually impaired, developed as a team project (SEBRAE Project). | HTML, CSS, JavaScript | https://surl.li/suaoap |
 
 
 <br>
 
 ---
 
-🌟 Obrigado por visitar meu perfil! Se quiser conversar sobre oportunidades ou projetos, sinta‑se à vontade para entrar em contato.
+🌟 Thanks for visit my profile! If you would like to talk about opportunities or projects, feel free to get in touch.
+
+🦒🐎
