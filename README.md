@@ -1,7 +1,7 @@
 <h1 align="center">🧑‍💻 Lucas Shimoda</h1> 
 
 ## `Estudante em Desenvolvimento de Sitemas`
-### `Inglês Básico`
+### `Inglês Avançado`
 
 Oi, eu sou o Lucas! Estou cursando Desenvolvimento de Sistemas integrado com o ensino médio no IFSP e uso este espaço para compartilhar meus projetos e aprender cada vez mais sobre programação. Busco aprender mais e evoluir como desenvolvedor.
 
